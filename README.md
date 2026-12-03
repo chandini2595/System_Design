@@ -1,8 +1,33 @@
-# System_Design
+# System Design
 
-Requirements — What should the system do? What are the non-functional needs?
-Estimation — Users, QPS, storage, read/write ratio.
-API & Data Model — Endpoints and what data we store.
-High-Level Architecture — Client → Load Balancer → Servers → DB.
-Database & Cache — SQL/NoSQL, Redis, replication, sharding.
-Scaling & Reliability — Bottlenecks, failures, availability, consistency, trade-offs.
+For every system design question, follow these 6 steps:
+
+### 1. Requirements
+- Functional requirements
+- Non-functional requirements
+
+### 2. Estimation
+- Users / QPS
+- Storage
+- Read vs. write ratio
+
+### 3. API & Data Model
+- API endpoints
+- Data to store
+
+### 4. High-Level Architecture
+- Client → Load Balancer → Servers → Cache → Database
+
+### 5. Database & Cache
+- SQL vs. NoSQL
+- Caching
+- Replication / Sharding
+
+### 6. Scaling & Reliability
+- Bottlenecks
+- Failures
+- Availability
+- Consistency
+- Trade-offs
+
+**Flow:** Requirements → Estimation → API/Data → Architecture → DB/Cache → Scaling/Reliability
